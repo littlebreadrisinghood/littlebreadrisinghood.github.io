@@ -1,14 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Little Bread Rising Hood offers artisan sourdough bread and small-batch baked goods in Milwaukie, Oregon.">
-<title>Little Bread Rising Hood</title>
+<meta name="description" content="Little Bread Rising Hood's Holiday Bake Stand featuring artisan sourdough, Christmas cookie boxes, mini loaf boxes, and homemade holiday candies in Milwaukie, Oregon.">
+
+<title>Holiday Bake Stand | Little Bread Rising Hood</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
+
 :root {
   --cream: #fbf6ef;
   --warm-cream: #f4eadc;
@@ -18,15 +21,28 @@
   --terracotta: #b86b4b;
   --tan: #e7ddc9;
   --border: #d8cbb8;
+  --holiday-red: #874b43;
+  --holiday-gold: #b49a70;
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* GENERAL */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
   font-family: 'Quicksand', sans-serif;
-  background: linear-gradient(to bottom, var(--cream), var(--warm-cream));
+  background: linear-gradient(
+    to bottom,
+    var(--cream),
+    var(--warm-cream)
+  );
   color: var(--dark-sage);
   overflow-x: hidden;
 }
@@ -37,7 +53,7 @@ section {
   padding: 55px 20px;
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-family: 'Playfair Display', serif;
 }
 
@@ -50,12 +66,15 @@ h2 {
 
 h3 {
   margin-top: 0;
-  color: var(--terracotta);
+  color: var(--holiday-red);
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 /* FLOATING BACKGROUND */
+
 .bubble {
   position: fixed;
   z-index: -1;
@@ -67,15 +86,31 @@ a { color: inherit; }
 }
 
 @keyframes float {
-  0% { transform: translateY(110vh); opacity: 0; }
-  20% { opacity: 0.6; }
-  100% { transform: translateY(-10vh); opacity: 0; }
+  0% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
 }
 
 /* HERO */
+
 .hero {
   padding: 70px 20px;
-  background: linear-gradient(135deg,#fbf6ef,#e8ddd0,#d8d2c8);
+  background: linear-gradient(
+    135deg,
+    #fbf6ef,
+    #e8ddd0,
+    #d8d2c8
+  );
 }
 
 .hero-content {
@@ -119,7 +154,21 @@ a { color: inherit; }
   opacity: 0.88;
 }
 
+/* HOLIDAY BANNER */
+
+.holiday-banner {
+  padding: 15px 20px;
+  background: var(--holiday-red);
+  color: var(--cream);
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1.6;
+}
+
 /* STAND INFORMATION */
+
 .stand-info {
   max-width: 900px;
   margin: 35px auto 0;
@@ -127,7 +176,7 @@ a { color: inherit; }
 }
 
 .stand-card {
-  padding: 25px;
+  padding: 30px;
   border: 1px solid #d1c4ae;
   border-radius: 18px;
   background: var(--tan);
@@ -135,19 +184,62 @@ a { color: inherit; }
   box-shadow: 0 10px 25px rgba(63,70,53,0.06);
 }
 
-.stand-card strong {
-  display: block;
-  margin-bottom: 8px;
-  font-family: 'Playfair Display', serif;
-  font-size: 1.3rem;
+.stand-card h2 {
+  color: var(--holiday-red);
+  font-size: 1.8rem;
+  margin-bottom: 18px;
 }
 
 .stand-card p {
-  margin: 5px 0;
-  line-height: 1.6;
+  margin: 10px 0;
+  line-height: 1.7;
+}
+
+.holiday-date {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.holiday-hours {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--holiday-red);
+}
+
+.holiday-divider {
+  width: 100px;
+  margin: 25px auto;
+  border: none;
+  border-top: 1px solid var(--holiday-gold);
+}
+
+/* QUICK LINKS */
+
+.quick-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.quick-links a {
+  padding: 12px 24px;
+  border-radius: 25px;
+  background: var(--holiday-red);
+  color: var(--cream);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.quick-links a:hover {
+  background: var(--terracotta);
+  transform: translateY(-2px);
 }
 
 /* CARDS */
+
 .card {
   padding: 26px;
   border: 1px solid var(--border);
@@ -156,7 +248,15 @@ a { color: inherit; }
   box-shadow: 0 12px 28px rgba(63,70,53,0.08);
 }
 
-/* MENUS */
+/* HOLIDAY MENU */
+
+.menu-intro {
+  text-align: center;
+  line-height: 1.8;
+  margin: 0 auto 35px;
+  max-width: 720px;
+}
+
 .menu-grid {
   display: grid;
   grid-template-columns: repeat(2,1fr);
@@ -164,7 +264,7 @@ a { color: inherit; }
 }
 
 .menu-category {
-  padding: 22px;
+  padding: 26px;
   border: 1px solid var(--border);
   border-radius: 16px;
   background: var(--card);
@@ -173,61 +273,345 @@ a { color: inherit; }
 
 .menu-category h3 {
   margin-bottom: 15px;
-  padding-bottom: 9px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
+  color: var(--holiday-red);
+  font-size: 1.5rem;
 }
 
 .menu-category p {
   margin: 9px 0;
+  line-height: 1.6;
+}
+
+.menu-price {
+  color: var(--holiday-red);
+  font-weight: 600;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8dfd2;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.category-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-heading h3 {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* COOKIE BOXES */
+
+.cookie-section {
+  margin-top: 25px;
+}
+
+.cookie-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.cookie-box {
+  padding: 22px 18px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--cream);
+  text-align: center;
+}
+
+.box-number {
+  margin-bottom: 8px;
+  color: var(--sage);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cookie-box h4 {
+  margin: 8px 0 18px;
+  color: var(--holiday-red);
+  font-size: 1.25rem;
+}
+
+.cookie-box p {
+  margin: 10px 0;
+  font-size: 0.95rem;
   line-height: 1.5;
 }
 
-.menu-day {
-  margin: 35px 0 20px;
-  text-align: center;
-  font-family: 'Playfair Display', serif;
-  font-size: 1.6rem;
-  color: var(--dark-sage);
-}
-
-.menu-divider {
+.cookie-box hr {
+  width: 45px;
   border: none;
-  border-top: 1px solid var(--border);
-  margin: 40px 0;
+  border-top: 1px solid var(--holiday-gold);
+  margin: 15px auto;
 }
 
-/* MARKET ANNOUNCEMENT */
-.market-note {
-  margin-top: 14px;
-  font-weight: 600;
-  color: var(--terracotta);
+/* MINI LOAF AND CANDY BOXES */
+
+.gift-grid {
+  margin-top: 25px;
 }
 
-.market-intro {
+.flavor-list {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+}
+
+.flavor-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e8dfd2;
+  line-height: 1.5;
+}
+
+.flavor-list li:last-child {
+  border-bottom: none;
+}
+
+.flavor-list li::before {
+  content: "✧";
+  color: var(--holiday-gold);
+  margin-right: 10px;
+}
+
+.availability-note {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--sage);
+  line-height: 1.7;
+}
+
+/* PREORDER SECTION */
+
+.order-intro {
+  max-width: 700px;
+  margin: 0 auto 28px;
   text-align: center;
   line-height: 1.8;
-  margin: 0 auto 28px;
-  max-width: 720px;
+}
+
+.order-notice {
+  margin-bottom: 28px;
+  padding: 20px;
+  border-left: 4px solid var(--holiday-red);
+  border-radius: 10px;
+  background: var(--warm-cream);
+  line-height: 1.7;
+}
+
+.order-notice p {
+  margin: 7px 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 18px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  border: 1px solid #cfc5b6;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--dark-sage);
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--holiday-red);
+  outline: 2px solid rgba(135,75,67,0.12);
+}
+
+/* ORDER PRODUCT QUANTITIES */
+
+.order-category {
+  margin-top: 28px;
+}
+
+.order-category h3 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 12px;
+}
+
+.order-product {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 75px 70px;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e8dfd2;
+}
+
+.order-product:last-child {
+  border-bottom: none;
+}
+
+.product-name {
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.product-description {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.product-price {
+  text-align: right;
+  color: var(--holiday-red);
+  font-weight: 600;
+}
+
+.quantity-input {
+  width: 70px;
+  margin: 0;
+  padding: 10px 6px;
+  text-align: center;
+}
+
+/* ORDER TOTAL */
+
+.order-total {
+  margin: 30px 0;
+  padding: 22px;
+  background: var(--tan);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.total-amount {
+  color: var(--holiday-red);
+  font-size: 1.6rem;
+}
+
+.total-note {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.order-error {
+  margin: 12px 0;
+  color: var(--holiday-red);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* SUBMIT BUTTON */
+
+button {
+  width: 100%;
+  padding: 15px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: var(--holiday-red);
+  color: var(--cream);
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  background: var(--terracotta);
+  transform: translateY(-2px);
+}
+
+.submit-note {
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-top: 15px;
 }
 
 /* ABOUT */
+
 .about-text {
   text-align: left;
   line-height: 1.8;
 }
 
 .fade {
+  opacity: 1;
+  transform: none;
+}
+
+.fade.animate {
   opacity: 0;
   transform: translateY(20px);
   transition: 1s ease;
 }
 
-.fade.show {
+.fade.animate.show {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* GALLERY */
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(2,1fr);
@@ -250,6 +634,7 @@ a { color: inherit; }
 }
 
 /* FOOTER */
+
 footer {
   margin-top: 45px;
   padding: 45px 20px 30px;
@@ -258,11 +643,20 @@ footer {
   text-align: center;
 }
 
-footer h2 { margin-bottom: 10px; }
+footer h2 {
+  margin-bottom: 10px;
+}
 
 .footer-text {
   margin: 0 auto 25px;
   opacity: 0.85;
+}
+
+.holiday-message {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  margin: 25px auto;
+  line-height: 1.6;
 }
 
 .social {
@@ -297,9 +691,16 @@ footer h2 { margin-bottom: 10px; }
 }
 
 /* MOBILE */
+
 @media (max-width:700px) {
-  section { padding: 42px 16px; }
-  .hero { padding: 50px 20px; }
+
+  section {
+    padding: 42px 16px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
 
   .hero-content {
     flex-direction: column;
@@ -307,156 +708,991 @@ footer h2 { margin-bottom: 10px; }
     text-align: center;
   }
 
-  .hero-right { text-align: center; }
-  .hero-right h1 { font-size: 2.35rem; }
+  .hero-right {
+    text-align: center;
+  }
+
+  .hero-right h1 {
+    font-size: 2.35rem;
+  }
 
   .menu-grid,
-  .gallery {
+  .cookie-grid,
+  .gallery,
+  .form-grid {
     grid-template-columns: 1fr;
   }
 
-  .gallery img { height: 300px; }
+  .gallery img {
+    height: 300px;
+  }
+
+  .stand-card {
+    padding: 25px 18px;
+  }
+
+  .menu-category {
+    padding: 22px 18px;
+  }
+
+  .category-heading h3 {
+    font-size: 1.3rem;
+  }
+
+  .cookie-box {
+    padding: 24px 18px;
+  }
+
+  .holiday-banner {
+    font-size: 0.85rem;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  .order-product {
+    grid-template-columns: minmax(0,1fr) 48px 60px;
+    gap: 10px;
+  }
+
+  .quantity-input {
+    width: 60px;
+  }
+
+  .product-name {
+    font-size: 0.95rem;
+  }
+
+  .product-description {
+    font-size: 0.8rem;
+  }
+
+  .total-row {
+    font-size: 1rem;
+  }
+
 }
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .bubble {
+    animation: none;
+    display: none;
+  }
+
+  .fade.animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+}
+
 </style>
 </head>
 
 <body>
 
 <!-- FLOATING BACKGROUND -->
+
 <div class="bubble" style="left:10%;"></div>
 <div class="bubble" style="left:40%;animation-delay:5s;"></div>
 <div class="bubble" style="left:70%;animation-delay:10s;"></div>
 
 <!-- HERO -->
+
 <header class="hero">
+
   <div class="hero-content">
+
     <div class="hero-left">
-      <img src="logo.png" class="logo" alt="Little Bread Rising Hood logo">
+
+      <img
+        src="logo.png"
+        class="logo"
+        alt="Little Bread Rising Hood logo"
+      >
+
     </div>
 
     <div class="hero-right">
+
       <h1>Little Bread Rising Hood</h1>
-      <p class="brand-name">Fresh Baked Happiness</p>
-      <p class="subtext">Artisan Sourdough Bread and Small Batch Bakes</p>
+
+      <p class="brand-name">
+        Fresh Baked Happiness
+      </p>
+
+      <p class="subtext">
+        Artisan Sourdough Bread and Small Batch Bakes
+      </p>
+
     </div>
+
   </div>
+
 </header>
 
-<!-- THIS WEEK'S ANNOUNCEMENT -->
-<div class="stand-info">
-  <div class="stand-card">
-    <strong>🌿 Fresh Bakes This Weekend! 🌿</strong>
+<!-- HOLIDAY BANNER -->
 
-    <p>
-      <b>Friday, December 4 &amp; Saturday, December 5, 2026</b>
-    </p>
+<div class="holiday-banner">
 
-    <p>
-      We're excited to bring you another weekend of fresh
-      sourdough breads, homemade muffins, cookies,
-      and delicious small-batch treats!
-    </p>
+  ✧ Special Holiday Bake Stand · December 23 · 7 AM–7 PM ✧
 
-    <p>
-      This week we're introducing two new sourdough flavors:
-      <b>Tuscan Herb</b> and <b>Rosemary Sea Salt!</b>
-    </p>
-
-    <p class="market-note">
-      ✨ Exciting News! ✨
-    </p>
-
-    <p>
-      We'll also be participating in the
-      <b>Oak Grove Elementary School Makers Market</b>
-      on Saturday, December 5!
-    </p>
-
-    <p>
-      Thank you for continuing to support our little bakery.
-      We can't wait to see you this weekend! 🧡
-    </p>
-  </div>
 </div>
 
-<!-- WEEKLY MENU -->
-<section id="weekly-menu">
-  <h2>🥖 This Week's Menu 🥖</h2>
+<!-- HOLIDAY ANNOUNCEMENT -->
 
-  <p class="market-intro">
-    December 4–5, 2026<br>
-    Enjoy a rotating selection of artisan sourdough breads
-    and small-batch baked goods, handcrafted with care.
-    All items are available while supplies last!
-  </p>
+<div class="stand-info">
 
-  <!-- FRIDAY MENU -->
-  <h3 class="menu-day">Friday, December 4</h3>
+  <div class="stand-card">
 
-  <div class="menu-grid">
+    <h2>
+      🎄 Our Special Holiday Bake Stand 🎄
+    </h2>
 
-    <div class="menu-category">
-      <h3>🥖 Sourdough Bread</h3>
-      <p>Classic</p>
-      <p>Cheddar Onion Garlic</p>
-      <p>Tuscan Herb ✨</p>
-    </div>
+    <p class="holiday-date">
+      Wednesday, December 23, 2026
+    </p>
 
-    <div class="menu-category">
-      <h3>🧁 Muffins</h3>
-      <p>Apple Cider Donut</p>
-    </div>
+    <p class="holiday-hours">
+      7:00 AM – 7:00 PM
+    </p>
 
-    <div class="menu-category">
-      <h3>🍪 Cookies</h3>
-      <p>Brown Butter Salted Chocolate Chip</p>
-    </div>
+    <hr class="holiday-divider">
 
-    <div class="menu-category">
-      <h3>✨ Extras</h3>
-      <p>Sourdough Cinnamon Rolls</p>
+    <p>
+      We're celebrating the holiday season with a special
+      one-day bake stand filled with handcrafted sourdough,
+      festive cookie boxes, mini loaf assortments,
+      and homemade holiday candies!
+    </p>
+
+    <p>
+      Whether you're looking for something to share at
+      Christmas dinner, a thoughtful gift, or a little
+      something sweet for yourself, we've got you covered.
+    </p>
+
+    <hr class="holiday-divider">
+
+    <p class="holiday-date">
+      Christmas Eve Preorder Pickups
+    </p>
+
+    <p>
+      Thursday, December 24
+    </p>
+
+    <p>
+      We will also be offering special Christmas Eve
+      pickups for holiday preorders!
+    </p>
+
+    <p>
+      Christmas Eve is for scheduled preorder pickups only.
+      The regular bake stand will not be open.
+    </p>
+
+    <div class="quick-links">
+
+      <a href="#weekly-menu">
+        View Holiday Menu
+      </a>
+
+      <a href="#order">
+        Place a Preorder
+      </a>
+
     </div>
 
   </div>
 
-  <hr class="menu-divider">
+</div>
 
-  <!-- SATURDAY MENU -->
-  <h3 class="menu-day">Saturday, December 5</h3>
+<!-- HOLIDAY MENU -->
 
-  <div class="menu-grid">
+<section id="weekly-menu">
 
-    <div class="menu-category">
-      <h3>🥖 Sourdough Bread</h3>
-      <p>Classic</p>
-      <p>Rosemary Sea Salt ✨</p>
-      <p>Jalapeño Cheddar</p>
+  <h2>
+    ✧ Holiday Bake Stand Menu ✧
+  </h2>
+
+  <p class="menu-intro">
+
+    Wednesday, December 23, 2026
+
+    <br><br>
+
+    A special collection of handcrafted breads,
+    festive treats, and thoughtfully assorted holiday boxes.
+    Perfect for gifting, gathering, and sharing a little
+    homemade happiness this Christmas.
+
+  </p>
+
+  <!-- SOURDOUGH BREAD -->
+
+  <div class="menu-category">
+
+    <h3>🥖 Artisan Sourdough Bread</h3>
+
+    <div class="menu-item">
+
+      <span>Classic Sourdough Bread</span>
+
+      <span class="menu-price">$10</span>
+
     </div>
 
-    <div class="menu-category">
-      <h3>🧁 Muffins</h3>
-      <p>Classic Coffee Cake</p>
+    <div class="menu-item">
+
+      <span>Rosemary Sea Salt Sourdough Bread</span>
+
+      <span class="menu-price">$13</span>
+
     </div>
 
-    <div class="menu-category">
-      <h3>🍪 Cookies</h3>
-      <p>Brown Butter Salted Chocolate Chip</p>
+  </div>
+
+  <!-- COOKIE BOXES -->
+
+  <div class="menu-category cookie-section">
+
+    <div class="category-heading">
+
+      <h3>🍪 Holiday Cookie Boxes</h3>
+
+      <span class="menu-price">
+        $18 / box
+      </span>
+
     </div>
 
-    <div class="menu-category">
-      <h3>✨ Extras</h3>
-      <p>Banana Bread Mini Loaves</p>
+    <p>
+      Choose from three delicious holiday cookie assortments,
+      each featuring a selection of our handcrafted cookies.
+    </p>
+
+    <div class="cookie-grid">
+
+      <!-- COOKIE BOX 1 -->
+
+      <div class="cookie-box">
+
+        <div class="box-number">
+          Box No. 1
+        </div>
+
+        <h4>Christmas Classics</h4>
+
+        <hr>
+
+        <p>
+          Brown Butter Salted Chocolate Chip
+        </p>
+
+        <p>
+          Molasses
+        </p>
+
+        <p>
+          Peanut Butter
+        </p>
+
+      </div>
+
+      <!-- COOKIE BOX 2 -->
+
+      <div class="cookie-box">
+
+        <div class="box-number">
+          Box No. 2
+        </div>
+
+        <h4>Holiday Indulgence</h4>
+
+        <hr>
+
+        <p>
+          Chocolate Crinkle
+        </p>
+
+        <p>
+          Butterscotch
+        </p>
+
+        <p>
+          White Chocolate Macadamia Nut
+        </p>
+
+      </div>
+
+      <!-- COOKIE BOX 3 -->
+
+      <div class="cookie-box">
+
+        <div class="box-number">
+          Box No. 3
+        </div>
+
+        <h4>Santa's Favorites</h4>
+
+        <hr>
+
+        <p>
+          Brown Butter Salted Chocolate Chip
+        </p>
+
+        <p>
+          Molasses
+        </p>
+
+        <p>
+          Chocolate Crinkle
+        </p>
+
+      </div>
+
     </div>
+
+  </div>
+
+  <!-- MINI LOAF AND CANDY BOXES -->
+
+  <div class="menu-grid gift-grid">
+
+    <!-- MINI LOAF BOXES -->
+
+    <div class="menu-category">
+
+      <div class="category-heading">
+
+        <h3>🎁 Mini Loaf Boxes</h3>
+
+        <span class="menu-price">
+          $17 / box
+        </span>
+
+      </div>
+
+      <p>
+        A delicious assortment of three handcrafted mini
+        loaves, perfect for gifting or enjoying with a
+        warm cup of coffee on Christmas morning.
+      </p>
+
+      <ul class="flavor-list">
+
+        <li>Classic Coffee Cake</li>
+
+        <li>Banana Bread</li>
+
+        <li>Double Chocolate Chip Bread</li>
+
+      </ul>
+
+    </div>
+
+    <!-- CANDY BOXES -->
+
+    <div class="menu-category">
+
+      <div class="category-heading">
+
+        <h3>🍬 Holiday Candy Boxes</h3>
+
+        <span class="menu-price">
+          $20 / box
+        </span>
+
+      </div>
+
+      <p>
+        A festive assortment of homemade holiday candies
+        and chocolate treats, perfect for sharing,
+        gifting, or satisfying your holiday sweet tooth.
+      </p>
+
+      <ul class="flavor-list">
+
+        <li>Classic Chocolate Fudge</li>
+
+        <li>Peanut Butter Fudge</li>
+
+        <li>Peppermint Bark</li>
+
+        <li>Chocolate Covered Almond Toffee</li>
+
+        <li>Chocolate Dipped Pretzels</li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <p class="availability-note">
+
+    All holiday bake stand items are available while
+    supplies last. Preordering is encouraged if you
+    have your heart set on something specific!
+
+  </p>
+
+  <div class="quick-links">
+
+    <a href="#order">
+      Preorder Your Holiday Treats
+    </a>
+
+  </div>
+
+</section>
+
+<!-- HOLIDAY PREORDER SECTION -->
+
+<section id="order">
+
+  <h2>
+    ✧ Place a Holiday Preorder ✧
+  </h2>
+
+  <p class="order-intro">
+
+    Reserve your favorite holiday treats ahead of time!
+    Preorders are available for our Wednesday Holiday
+    Bake Stand or a special Christmas Eve pickup.
+
+  </p>
+
+  <div class="card">
+
+    <div class="order-notice">
+
+      <p>
+        <strong>
+          Please read before placing your preorder.
+        </strong>
+      </p>
+
+      <p>
+        Your order is not final until it has been confirmed.
+        I will review your request and contact you to confirm
+        availability and your pickup arrangements.
+      </p>
+
+      <p>
+        Payment will be requested once your order has
+        been confirmed and must be completed before pickup.
+      </p>
+
+      <p>
+        Christmas Eve pickups are available by preorder only.
+      </p>
+
+    </div>
+
+    <form
+      id="holiday-order-form"
+      action="https://formspree.io/f/xbdwykyq"
+      method="POST"
+    >
+
+      <!-- CUSTOMER INFORMATION -->
+
+      <h3>Customer Information</h3>
+
+      <div class="form-grid">
+
+        <div class="form-group">
+
+          <label for="customer-name">
+            Full Name
+          </label>
+
+          <input
+            type="text"
+            id="customer-name"
+            name="Customer Name"
+            autocomplete="name"
+            placeholder="First and last name"
+            required
+          >
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="customer-phone">
+            Phone Number
+          </label>
+
+          <input
+            type="tel"
+            id="customer-phone"
+            name="Phone Number"
+            autocomplete="tel"
+            placeholder="Your phone number"
+            required
+          >
+
+        </div>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="customer-email">
+          Email Address
+        </label>
+
+        <input
+          type="email"
+          id="customer-email"
+          name="Email Address"
+          autocomplete="email"
+          placeholder="Your email address"
+          required
+        >
+
+      </div>
+
+      <!-- PICKUP INFORMATION -->
+
+      <h3>Pickup Information</h3>
+
+      <div class="form-group">
+
+        <label for="pickup-day">
+          Select Your Pickup Day
+        </label>
+
+        <select
+          id="pickup-day"
+          name="Pickup Day"
+          required
+        >
+
+          <option value="">
+            Choose your pickup day
+          </option>
+
+          <option value="Wednesday, December 23, 2026">
+            Wednesday, December 23 – Holiday Bake Stand
+          </option>
+
+          <option value="Thursday, December 24, 2026">
+            Thursday, December 24 – Christmas Eve
+          </option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="pickup-time">
+          Preferred Pickup Time
+        </label>
+
+        <input
+          type="text"
+          id="pickup-time"
+          name="Preferred Pickup Time"
+          placeholder="Example: 10 AM or anytime after noon"
+          required
+        >
+
+        <p
+          id="pickup-note"
+          style="font-size:0.85rem;line-height:1.6;"
+          aria-live="polite"
+        >
+          Your preferred pickup time will be confirmed
+          when your order is accepted.
+        </p>
+
+      </div>
+
+      <!-- PRODUCT SELECTION -->
+
+      <h3 style="margin-top:35px;">
+        Select Your Holiday Treats
+      </h3>
+
+      <p style="line-height:1.7;">
+
+        Enter the quantity you would like to order
+        next to each item. Leave the quantity at zero
+        for anything you do not wish to purchase.
+
+      </p>
+
+      <!-- SOURDOUGH BREAD -->
+
+      <div class="order-category">
+
+        <h3>🥖 Sourdough Bread</h3>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Classic Sourdough Bread
+
+          </div>
+
+          <div class="product-price">
+            $10
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Classic Sourdough Bread Quantity"
+            aria-label="Classic Sourdough Bread quantity"
+            data-product="Classic Sourdough Bread"
+            data-price="10"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Rosemary Sea Salt Sourdough Bread
+
+          </div>
+
+          <div class="product-price">
+            $13
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Rosemary Sea Salt Sourdough Bread Quantity"
+            aria-label="Rosemary Sea Salt Sourdough Bread quantity"
+            data-product="Rosemary Sea Salt Sourdough Bread"
+            data-price="13"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+      </div>
+
+      <!-- COOKIE BOXES -->
+
+      <div class="order-category">
+
+        <h3>🍪 Holiday Cookie Boxes</h3>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Box 1: Christmas Classics
+
+            <span class="product-description">
+
+              Brown Butter Salted Chocolate Chip,
+              Molasses, Peanut Butter
+
+            </span>
+
+          </div>
+
+          <div class="product-price">
+            $18
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Christmas Classics Cookie Box Quantity"
+            aria-label="Christmas Classics Cookie Box quantity"
+            data-product="Christmas Classics Cookie Box"
+            data-price="18"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Box 2: Holiday Indulgence
+
+            <span class="product-description">
+
+              Chocolate Crinkle, Butterscotch,
+              White Chocolate Macadamia Nut
+
+            </span>
+
+          </div>
+
+          <div class="product-price">
+            $18
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Holiday Indulgence Cookie Box Quantity"
+            aria-label="Holiday Indulgence Cookie Box quantity"
+            data-product="Holiday Indulgence Cookie Box"
+            data-price="18"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Box 3: Santa's Favorites
+
+            <span class="product-description">
+
+              Brown Butter Salted Chocolate Chip,
+              Molasses, Chocolate Crinkle
+
+            </span>
+
+          </div>
+
+          <div class="product-price">
+            $18
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Santas Favorites Cookie Box Quantity"
+            aria-label="Santa's Favorites Cookie Box quantity"
+            data-product="Santa's Favorites Cookie Box"
+            data-price="18"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+      </div>
+
+      <!-- MINI LOAF BOXES -->
+
+      <div class="order-category">
+
+        <h3>🎁 Mini Loaf Boxes</h3>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Holiday Mini Loaf Box
+
+            <span class="product-description">
+
+              Classic Coffee Cake, Banana Bread,
+              Double Chocolate Chip Bread
+
+            </span>
+
+          </div>
+
+          <div class="product-price">
+            $17
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Holiday Mini Loaf Box Quantity"
+            aria-label="Holiday Mini Loaf Box quantity"
+            data-product="Holiday Mini Loaf Box"
+            data-price="17"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+      </div>
+
+      <!-- CANDY BOXES -->
+
+      <div class="order-category">
+
+        <h3>🍬 Holiday Candy Boxes</h3>
+
+        <div class="order-product">
+
+          <div class="product-name">
+
+            Holiday Candy Box
+
+            <span class="product-description">
+
+              Classic Chocolate Fudge, Peanut Butter Fudge,
+              Peppermint Bark, Chocolate Covered Almond Toffee,
+              Chocolate Dipped Pretzels
+
+            </span>
+
+          </div>
+
+          <div class="product-price">
+            $20
+          </div>
+
+          <input
+            type="number"
+            class="quantity-input"
+            name="Holiday Candy Box Quantity"
+            aria-label="Holiday Candy Box quantity"
+            data-product="Holiday Candy Box"
+            data-price="20"
+            min="0"
+            step="1"
+            value="0"
+          >
+
+        </div>
+
+      </div>
+
+      <!-- AUTOMATIC ORDER TOTAL -->
+
+      <div class="order-total">
+
+        <div class="total-row">
+
+          <span>Estimated Order Total</span>
+
+          <span
+            class="total-amount"
+            id="display-total"
+            aria-live="polite"
+          >
+            $0.00
+          </span>
+
+        </div>
+
+        <p class="total-note">
+
+          Your final total and item availability will be
+          confirmed before payment is requested.
+
+        </p>
+
+      </div>
+
+      <!-- ADDITIONAL NOTES -->
+
+      <div class="form-group">
+
+        <label for="additional-notes">
+          Additional Notes or Special Requests
+        </label>
+
+        <textarea
+          id="additional-notes"
+          name="Additional Notes"
+          placeholder="Please include any questions, pickup details, or special requests here."
+        ></textarea>
+
+      </div>
+
+      <!-- HIDDEN ORDER INFORMATION -->
+
+      <input
+        type="hidden"
+        id="order-summary"
+        name="Order Summary"
+        value=""
+      >
+
+      <input
+        type="hidden"
+        id="estimated-total"
+        name="Estimated Order Total"
+        value="$0.00"
+      >
+
+      <input
+        type="hidden"
+        name="_subject"
+        value="New Holiday Bake Stand Preorder"
+      >
+
+      <!-- ERROR MESSAGE -->
+
+      <p
+        id="order-error"
+        class="order-error"
+        role="alert"
+        hidden
+      >
+        Please select at least one item before submitting
+        your preorder.
+      </p>
+
+      <!-- SUBMIT -->
+
+      <button type="submit">
+
+        Submit Holiday Preorder
+
+      </button>
+
+      <p class="submit-note">
+
+        Thank you for supporting our little bakery this
+        holiday season! We will be in touch to confirm
+        your order and arrange payment.
+
+      </p>
+
+    </form>
 
   </div>
 
 </section>
 
 <!-- ABOUT -->
+
 <section id="about" class="fade">
+
   <h2>🌿 About</h2>
 
   <div class="card about-text">
+
     <p>
       Little Bread Rising Hood was born from a simple idea:
       slow down, bake with intention, and share something real.
@@ -488,72 +1724,288 @@ footer h2 { margin-bottom: 10px; }
       Thank you for supporting small, local, and handmade—it
       truly matters.
     </p>
+
   </div>
+
 </section>
 
 <!-- GALLERY -->
+
 <section>
+
   <h2>📸 Gallery</h2>
 
   <div class="gallery">
-    <img src="gallery1.jpg" alt="Fresh artisan sourdough loaf" loading="lazy">
-    <img src="gallery2.png" alt="Artisan inclusion sourdough loaf" loading="lazy">
-    <img src="gallery3.png" alt="Freshly baked cookies" loading="lazy">
-    <img src="gallery4.jpg" alt="Small-batch muffins" loading="lazy">
-    <img src="gallery6.jpg" alt="Freshly baked muffins" loading="lazy">
-    <img src="gallery5.jpg" alt="Handcrafted sourdough bread" loading="lazy">
+
+    <img
+      src="gallery1.jpg"
+      alt="Fresh artisan sourdough loaf"
+      loading="lazy"
+    >
+
+    <img
+      src="gallery2.png"
+      alt="Artisan inclusion sourdough loaf"
+      loading="lazy"
+    >
+
+    <img
+      src="gallery3.png"
+      alt="Freshly baked cookies"
+      loading="lazy"
+    >
+
+    <img
+      src="gallery4.jpg"
+      alt="Small-batch muffins"
+      loading="lazy"
+    >
+
+    <img
+      src="gallery6.jpg"
+      alt="Freshly baked muffins"
+      loading="lazy"
+    >
+
+    <img
+      src="gallery5.jpg"
+      alt="Handcrafted sourdough bread"
+      loading="lazy"
+    >
+
   </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer>
+
   <h2>Stay Connected</h2>
 
   <p class="footer-text">
+
     Follow along for weekly menus, bake stand updates,
     and fresh-from-the-oven photos.
+
   </p>
 
   <div class="social">
+
     <a
       href="https://www.instagram.com/little.bread.rising.hood/"
       target="_blank"
       rel="noopener noreferrer"
-    >Instagram</a>
+    >
+      Instagram
+    </a>
 
     <a
       href="https://www.facebook.com/littlebreadrisinghood"
       target="_blank"
       rel="noopener noreferrer"
-    >Facebook</a>
+    >
+      Facebook
+    </a>
 
     <a
       href="https://venmo.com/u/littlebreadrisinghood"
       target="_blank"
       rel="noopener noreferrer"
-    >Venmo</a>
+    >
+      Venmo
+    </a>
+
   </div>
 
-  <p class="copyright">
-    © 2026 Little Bread Rising Hood · Milwaukie, Oregon
+  <p class="holiday-message">
+
+    Wishing you and your loved ones a warm,
+    happy, and delicious holiday season.
+
+    <br>
+
+    Merry Christmas from Little Bread Rising Hood! ♡
+
   </p>
+
+  <p class="copyright">
+
+    © 2026 Little Bread Rising Hood · Milwaukie, Oregon
+
+  </p>
+
 </footer>
 
 <script>
+
 /* ABOUT SECTION FADE ANIMATION */
+
 const aboutSection = document.getElementById("about");
 
 function showAboutSection() {
+
   if (
     aboutSection &&
-    aboutSection.getBoundingClientRect().top < window.innerHeight - 100
+    aboutSection.getBoundingClientRect().top <
+    window.innerHeight - 100
   ) {
+
     aboutSection.classList.add("show");
+
   }
+
 }
 
-window.addEventListener("scroll", showAboutSection);
-window.addEventListener("load", showAboutSection);
+if (aboutSection) {
+
+  aboutSection.classList.add("animate");
+
+  window.addEventListener("scroll", showAboutSection);
+
+  window.addEventListener("load", showAboutSection);
+
+  showAboutSection();
+
+}
+
+/* AUTOMATIC ORDER TOTAL */
+
+const orderForm = document.getElementById("holiday-order-form");
+
+const quantityInputs = document.querySelectorAll(".quantity-input");
+
+const displayTotal = document.getElementById("display-total");
+
+const estimatedTotal = document.getElementById("estimated-total");
+
+const orderSummary = document.getElementById("order-summary");
+
+const orderError = document.getElementById("order-error");
+
+function updateOrderTotal() {
+
+  let total = 0;
+
+  let totalQuantity = 0;
+
+  let summary = [];
+
+  quantityInputs.forEach(function(input) {
+
+    const quantity = Number(input.value) || 0;
+
+    const price = Number(input.dataset.price);
+
+    const product = input.dataset.product;
+
+    if (
+      quantity > 0 &&
+      Number.isInteger(quantity)
+    ) {
+
+      const itemTotal = quantity * price;
+
+      total += itemTotal;
+
+      totalQuantity += quantity;
+
+      summary.push(
+        quantity + " x " + product +
+        " — $" + itemTotal.toFixed(2)
+      );
+
+    }
+
+  });
+
+  displayTotal.textContent =
+    "$" + total.toFixed(2);
+
+  estimatedTotal.value =
+    "$" + total.toFixed(2);
+
+  orderSummary.value =
+    summary.join("\n");
+
+  if (totalQuantity > 0) {
+
+    orderError.hidden = true;
+
+  }
+
+  return totalQuantity;
+
+}
+
+/* UPDATE TOTAL WHEN QUANTITIES CHANGE */
+
+quantityInputs.forEach(function(input) {
+
+  input.addEventListener("input", updateOrderTotal);
+
+  input.addEventListener("change", updateOrderTotal);
+
+});
+
+/* PICKUP DAY INFORMATION */
+
+const pickupDay = document.getElementById("pickup-day");
+
+const pickupNote = document.getElementById("pickup-note");
+
+pickupDay.addEventListener("change", function() {
+
+  if (
+    pickupDay.value === "Wednesday, December 23, 2026"
+  ) {
+
+    pickupNote.textContent =
+      "Wednesday's Holiday Bake Stand is open from 7 AM to 7 PM. Please request a pickup time within these hours.";
+
+  } else if (
+    pickupDay.value === "Thursday, December 24, 2026"
+  ) {
+
+    pickupNote.textContent =
+      "Christmas Eve is for scheduled preorder pickups only. Your pickup time will be arranged when your order is confirmed.";
+
+  } else {
+
+    pickupNote.textContent =
+      "Your preferred pickup time will be confirmed when your order is accepted.";
+
+  }
+
+});
+
+/* VALIDATE ORDER BEFORE SUBMISSION */
+
+orderForm.addEventListener("submit", function(event) {
+
+  const totalQuantity = updateOrderTotal();
+
+  if (totalQuantity === 0) {
+
+    event.preventDefault();
+
+    orderError.hidden = false;
+
+    orderError.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+
+  }
+
+});
+
+/* INITIAL ORDER TOTAL */
+
+updateOrderTotal();
+
+window.addEventListener("pageshow", updateOrderTotal);
+
 </script>
 
 </body>
